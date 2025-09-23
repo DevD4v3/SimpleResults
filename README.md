@@ -9,13 +9,13 @@
 [![SimpleResults-FluentValidation](https://img.shields.io/nuget/vpre/SimpleResults.FluentValidation?label=SimpleResults.FluentValidation%20-%20nuget&color=red)](https://www.nuget.org/packages/SimpleResults.FluentValidation)
 [![downloads](https://img.shields.io/nuget/dt/SimpleResults.FluentValidation?color=yellow)](https://www.nuget.org/packages/SimpleResults.FluentValidation)
 
-[![SimpleResults-logo](https://raw.githubusercontent.com/MrDave1999/SimpleResults/master/SimpleResults-logo.png)](https://github.com/MrDave1999/SimpleResults)
+[![SimpleResults-logo](https://raw.githubusercontent.com/DevD4v3/SimpleResults/master/SimpleResults-logo.png)](https://github.com/DevD4v3/SimpleResults)
 
 A simple library to implement the Result pattern for returning from services. It also provides a mechanism for translating the Result object to an [ActionResult](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.actionresult?view=aspnetcore-7.0) or [IResult](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.http.iresult?view=aspnetcore-7.0).
 
 > This library was inspired by [Ardalis.Result](https://github.com/ardalis/Result).
 
-See the [API documentation](https://mrdave1999.github.io/SimpleResults/api/SimpleResults.html) for more information on this project.
+See the [API documentation](https://DevD4v3.github.io/SimpleResults/api/SimpleResults.html) for more information on this project.
 
 ## Index
 
@@ -160,7 +160,7 @@ With any of these types you can handle errors and at the same time generate erro
 
 This approach provides a new way to generate an error using return statements without the need to throw exceptions.
 
-See the [API documentation](https://mrdave1999.github.io/SimpleResults/api/SimpleResults.html) for more information on these types.
+See the [API documentation](https://DevD4v3.github.io/SimpleResults/api/SimpleResults.html) for more information on these types.
 
 ### Using the `Result` type
 
@@ -353,9 +353,9 @@ public class UserService
 
 ### Integration with ASP.NET Core
 
-You can convert the Result object to a [Microsoft.AspNetCore.Mvc.ActionResult](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.actionresult-1?view=aspnetcore-7.0) using the [ToActionResult](https://mrdave1999.github.io/SimpleResults/api/SimpleResults.ResultExtensions.ToActionResult.html) extension method.
+You can convert the Result object to a [Microsoft.AspNetCore.Mvc.ActionResult](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.actionresult-1?view=aspnetcore-7.0) using the [ToActionResult](https://DevD4v3.github.io/SimpleResults/api/SimpleResults.ResultExtensions.ToActionResult.html) extension method.
 
-You need to install the [SimpleResults.AspNetCore](https://www.nuget.org/packages/SimpleResults.AspNetCore) package to have access to the extension method. See the [ResultExtensions](https://mrdave1999.github.io/SimpleResults/api/SimpleResults.ResultExtensions.html#methods) class to find all extension methods.
+You need to install the [SimpleResults.AspNetCore](https://www.nuget.org/packages/SimpleResults.AspNetCore) package to have access to the extension method. See the [ResultExtensions](https://DevD4v3.github.io/SimpleResults/api/SimpleResults.ResultExtensions.html#methods) class to find all extension methods.
 
 **Example:**
 ```cs
@@ -394,11 +394,11 @@ public class UserController
         => _userService.GetAll().ToActionResult();
 }
 ```
-See the [API documentation](https://mrdave1999.github.io/SimpleResults/api/SimpleResults.ResultExtensions.html#methods) for a list of available extension methods.
+See the [API documentation](https://DevD4v3.github.io/SimpleResults/api/SimpleResults.ResultExtensions.html#methods) for a list of available extension methods.
 
 #### Using TranslateResultToActionResult as an action filter
 
-You can also use the [TranslateResultToActionResult](https://mrdave1999.github.io/SimpleResults/api/SimpleResults.TranslateResultToActionResultAttribute.html) filter to translate the Result object to [ActionResult](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.actionresult?view=aspnetcore-7.0). 
+You can also use the [TranslateResultToActionResult](https://DevD4v3.github.io/SimpleResults/api/SimpleResults.TranslateResultToActionResultAttribute.html) filter to translate the Result object to [ActionResult](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.actionresult?view=aspnetcore-7.0). 
 
 `TranslateResultToActionResultAttribute` class will internally call the `ToActionResult` method and perform the translation.
 
@@ -418,11 +418,11 @@ public class UserController
 ```
 The return value of `Get` action is a `Result<User>`. **After the action is executed**, the filter (i.e. `TranslateResultToActionResult`) will run and translate the `Result<User>` to [ActionResult](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.actionresult?view=aspnetcore-7.0).
 
-[See the source code](https://github.com/MrDave1999/SimpleResults/blob/e0b4bf02c77c02862f0a95ded268ee05cbc6d033/src/AspNetCore/TranslateResultToActionResultAttribute.cs#L12), it is very simple.
+[See the source code](https://github.com/DevD4v3/SimpleResults/blob/e0b4bf02c77c02862f0a95ded268ee05cbc6d033/src/AspNetCore/TranslateResultToActionResultAttribute.cs#L12), it is very simple.
 
 #### Add action filter as global
 
-If you do not want to use the filter on each controller, you can add it globally for all controllers (see [sample](https://github.com/MrDave1999/SimpleResults/blob/e0b4bf02c77c02862f0a95ded268ee05cbc6d033/samples/SimpleResults.Example.AspNetCore/Program.cs#L10C1-L14C4)).
+If you do not want to use the filter on each controller, you can add it globally for all controllers (see [sample](https://github.com/DevD4v3/SimpleResults/blob/e0b4bf02c77c02862f0a95ded268ee05cbc6d033/samples/SimpleResults.Example.AspNetCore/Program.cs#L10C1-L14C4)).
 ```cs
 builder.Services.AddControllers(options =>
 {
@@ -436,7 +436,7 @@ This way you no longer need to add the `TranslateResultToActionResult` attribute
 
 As of version 2.3.0, a feature has been added to convert the Result object to an implementation of [Microsoft.AspNetCore.Http.IResult](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.http.iresult?view=aspnetcore-7.0).
 
-You only need to use the extension method called [ToHttpResult](https://mrdave1999.github.io/SimpleResults/api/SimpleResults.ResultExtensions.ToHttpResult.html). See the [ResultExtensions](https://mrdave1999.github.io/SimpleResults/api/SimpleResults.ResultExtensions.html#methods) class to find all extension methods.
+You only need to use the extension method called [ToHttpResult](https://DevD4v3.github.io/SimpleResults/api/SimpleResults.ResultExtensions.ToHttpResult.html). See the [ResultExtensions](https://DevD4v3.github.io/SimpleResults/api/SimpleResults.ResultExtensions.html#methods) class to find all extension methods.
 
 **Example:**
 ```cs
@@ -464,7 +464,7 @@ public static class UserEndpoint
     }
 }
 ```
-You can also use the [TranslateResultToHttpResult](https://mrdave1999.github.io/SimpleResults/api/SimpleResults.TranslateResultToHttpResultFilter.html) filter to translate the Result object to an implementation of [IResult](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.http.iresult?view=aspnetcore-7.0). 
+You can also use the [TranslateResultToHttpResult](https://DevD4v3.github.io/SimpleResults/api/SimpleResults.TranslateResultToHttpResultFilter.html) filter to translate the Result object to an implementation of [IResult](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.http.iresult?view=aspnetcore-7.0). 
 
 `TranslateResultToHttpResultFilter` class will internally call the `ToHttpResult` method and perform the translation.
 
@@ -487,15 +487,15 @@ public static class UserEndpoint
 ```
 The endpoint handler returns a `Result<User>`. After the handler is executed, the filter (i.e. `TranslateResultToHttpResult`) will run and translate the `Result<User>` to an implementation of [IResult](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.http.iresult?view=aspnetcore-7.0).
 
-[See the source code](https://github.com/MrDave1999/SimpleResults/blob/25387945f57241dadad3baf52886ab59949c98fa/src/AspNetCore/TranslateResultToHttpResultFilter.cs#L26), it is very simple.
+[See the source code](https://github.com/DevD4v3/SimpleResults/blob/25387945f57241dadad3baf52886ab59949c98fa/src/AspNetCore/TranslateResultToHttpResultFilter.cs#L26), it is very simple.
 
 #### Validating with the ModelState property
 
 [SimpleResults.AspNetCore](https://www.nuget.org/packages/SimpleResults.AspNetCore) package also adds extension methods for the [ModelStateDictionary](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.modelbinding.modelstatedictionary?view=aspnetcore-7.0) type.
 
-See the [ModelStateDictionaryExtensions](https://mrdave1999.github.io/SimpleResults/api/SimpleResults.SRModelStateDictionaryExtensions.html) class to find all extension methods.
+See the [ModelStateDictionaryExtensions](https://DevD4v3.github.io/SimpleResults/api/SimpleResults.SRModelStateDictionaryExtensions.html) class to find all extension methods.
 
-The `ModelStateDictionary` type contains the validation errors that are displayed to the client. Somehow these errors must be included in an instance of type [Result](https://mrdave1999.github.io/SimpleResults/api/SimpleResults.Result.html).
+The `ModelStateDictionary` type contains the validation errors that are displayed to the client. Somehow these errors must be included in an instance of type [Result](https://DevD4v3.github.io/SimpleResults/api/SimpleResults.Result.html).
 
 ##### Manual validation
 
@@ -520,7 +520,7 @@ public class OrderController : ControllerBase
     }
 }
 ```
-In this example a manual validation is performed with `ModelState.IsFailed()` (an extension method), so if the model state is failed, an invalid result type is returned. What `ModelState.Invalid()` does is to convert the instance of `ModelStateDictionary` to an instance of type [Result](https://mrdave1999.github.io/SimpleResults/api/SimpleResults.Result.html), so in the result object the validation errors will be added.
+In this example a manual validation is performed with `ModelState.IsFailed()` (an extension method), so if the model state is failed, an invalid result type is returned. What `ModelState.Invalid()` does is to convert the instance of `ModelStateDictionary` to an instance of type [Result](https://DevD4v3.github.io/SimpleResults/api/SimpleResults.Result.html), so in the result object the validation errors will be added.
 
 After the controller action is executed, the `TranslateResultToActionResult` filter will translate the Result object to an instance of type `ActionResult`.
 
@@ -546,11 +546,11 @@ public class OrderController : ControllerBase
     }
 }
 ```
-`ModelState.BadRequest()` has a behavior similar to `ModelState.Invalid()`, the difference is that the first one returns an instance of type [BadRequestObjectResult](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.badrequestobjectresult?view=aspnetcore-7.0) in which contains the instance of type [Result](https://mrdave1999.github.io/SimpleResults/api/SimpleResults.Result.html).
+`ModelState.BadRequest()` has a behavior similar to `ModelState.Invalid()`, the difference is that the first one returns an instance of type [BadRequestObjectResult](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.badrequestobjectresult?view=aspnetcore-7.0) in which contains the instance of type [Result](https://DevD4v3.github.io/SimpleResults/api/SimpleResults.Result.html).
 
 ##### Automatic validation
 
-You need to make a setting in the `Program.cs` to convert the instance of type `ModelStateDictionary` to an instance of type [Result](https://mrdave1999.github.io/SimpleResults/api/SimpleResults.Result.html) when the model validation fails.
+You need to make a setting in the `Program.cs` to convert the instance of type `ModelStateDictionary` to an instance of type [Result](https://DevD4v3.github.io/SimpleResults/api/SimpleResults.Result.html) when the model validation fails.
 
 **Example:**
 ```cs
@@ -620,22 +620,22 @@ public class UserService
     }
 }
 ```
-See the [API documentation](https://mrdave1999.github.io/SimpleResults/api/SimpleResults.SRFluentValidationResultExtensions.html#methods) for a list of available extension methods.
+See the [API documentation](https://DevD4v3.github.io/SimpleResults/api/SimpleResults.SRFluentValidationResultExtensions.html#methods) for a list of available extension methods.
 
 ## Samples
 
 You can find a complete and functional example in these projects:
-- [SimpleResults.Example](https://github.com/MrDave1999/SimpleResults/tree/master/samples/SimpleResults.Example)
-- [SimpleResults.Example.NativeAOT](https://github.com/MrDave1999/SimpleResults/tree/master/samples/SimpleResults.Example.NativeAOT)
-- [SimpleResults.Example.AspNetCore](https://github.com/MrDave1999/SimpleResults/tree/master/samples/SimpleResults.Example.AspNetCore)
-- [SimpleResults.Example.Web.Tests](https://github.com/MrDave1999/SimpleResults/tree/master/samples/SimpleResults.Example.Web.Tests)
-- [SimpleResults.Example.FluentValidation](https://github.com/MrDave1999/SimpleResults/tree/master/samples/SimpleResults.Example/FluentValidation)
-- [Double-V-Partners](https://github.com/MrDave1999/double-v-partners/tree/master/backend/src/Features/Users)
-- [Orders.Sample](https://github.com/MrDave1999/orders-sample/tree/master/src/Application/Features/Orders)
+- [SimpleResults.Example](https://github.com/DevD4v3/SimpleResults/tree/master/samples/SimpleResults.Example)
+- [SimpleResults.Example.NativeAOT](https://github.com/DevD4v3/SimpleResults/tree/master/samples/SimpleResults.Example.NativeAOT)
+- [SimpleResults.Example.AspNetCore](https://github.com/DevD4v3/SimpleResults/tree/master/samples/SimpleResults.Example.AspNetCore)
+- [SimpleResults.Example.Web.Tests](https://github.com/DevD4v3/SimpleResults/tree/master/samples/SimpleResults.Example.Web.Tests)
+- [SimpleResults.Example.FluentValidation](https://github.com/DevD4v3/SimpleResults/tree/master/samples/SimpleResults.Example/FluentValidation)
+- [Double-V-Partners](https://github.com/DevD4v3/double-v-partners/tree/master/backend/src/Features/Users)
+- [Orders.Sample](https://github.com/DevD4v3/orders-sample/tree/master/src/Application/Features/Orders)
 
 ## Language settings
 
-`SimpleResults` has resources that contain response messages. [See the source code](https://github.com/MrDave1999/SimpleResults/tree/23f5fdb4af10195b182ace9ff78fb4fbf4fa9768/src/Core/Resources).
+`SimpleResults` has resources that contain response messages. [See the source code](https://github.com/DevD4v3/SimpleResults/tree/23f5fdb4af10195b182ace9ff78fb4fbf4fa9768/src/Core/Resources).
 
 At the moment there are only two resources:
 - `ResponseMessages.resx`. It contains messages in English.
