@@ -16,8 +16,8 @@
     <Copyright>Copyright (c) Dave Roman</Copyright>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageIcon>SimpleResults-icon-nuget.png</PackageIcon>
-    <PackageProjectUrl>https://mrdave1999.github.io/SimpleResults</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/MrDave1999/SimpleResults</RepositoryUrl>
+    <PackageProjectUrl>https://DevD4v3.github.io/SimpleResults</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/DevD4v3/SimpleResults</RepositoryUrl>
     <PackageTags>result, pattern, web, api, aspnetcore</PackageTags>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageRequireLicenseAcceptance>False</PackageRequireLicenseAcceptance>
@@ -25,7 +25,7 @@
       A simple package that translates the Result object to ActionResult or IResult.
     </Description>
     <Version>4.0.0</Version>
-    <PackageReleaseNotes>See https://github.com/MrDave1999/SimpleResults/releases</PackageReleaseNotes>
+    <PackageReleaseNotes>See https://github.com/DevD4v3/SimpleResults/releases</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>
