@@ -13,7 +13,7 @@ public class PersonService
     public Result Create(Person person)
     {
         ValidationResult result = new PersonValidator().Validate(person);
-        if(result.IsFailed())
+        if (result.IsFailed())
         {
             return Result.Invalid(result.AsErrors());
         }
@@ -22,7 +22,7 @@ public class PersonService
         return Result.CreatedResource();
     }
 
-    public ListedResult<Person> GetAll() 
+    public ListedResult<Person> GetAll()
     {
         if (_persons.Count == 0)
         {

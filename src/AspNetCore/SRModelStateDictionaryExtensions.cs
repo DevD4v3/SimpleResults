@@ -78,7 +78,7 @@ public static class SRModelStateDictionaryExtensions
 
     private static IEnumerable<string> AsErrors(this ModelStateDictionary modelState)
     {
-        foreach (var(propertyName, value) in modelState)
+        foreach (var (propertyName, value) in modelState)
         {
             var errors = value
                 .Errors

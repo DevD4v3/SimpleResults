@@ -8,7 +8,7 @@ var userService = new UserService(users);
 ListedResult<User> result = userService.GetAll();
 
 var json = JsonSerializer.Serialize(
-    result, 
+    result,
     CustomContext.Default.ListedResultUser);
 
 Console.WriteLine(json);
@@ -19,7 +19,7 @@ var deserializedResult = JsonSerializer.Deserialize(
 
 Console.WriteLine();
 Console.WriteLine("Status: " + deserializedResult.Status);
-foreach(var user in deserializedResult.Data)
+foreach (var user in deserializedResult.Data)
 {
     Console.WriteLine($"Id: {user.Id}, Name: {user.Name}");
 }

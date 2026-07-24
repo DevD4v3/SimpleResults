@@ -81,7 +81,7 @@ public class SystemTextJsonResultOfT
     {
         // Arrange
         var options = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
-        Result<CreatedId> expectedResult = Result.Success(new CreatedId { Id = 1 } );
+        Result<CreatedId> expectedResult = Result.Success(new CreatedId { Id = 1 });
         var json =
             $$"""
             {

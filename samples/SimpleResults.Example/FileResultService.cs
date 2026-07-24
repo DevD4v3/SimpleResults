@@ -4,7 +4,7 @@ public class FileResultService
 {
     public Result<ByteArrayFileContent> GetByteArray(string fileName)
     {
-        if(string.IsNullOrWhiteSpace(fileName))
+        if (string.IsNullOrWhiteSpace(fileName))
         {
             return Result.Invalid("FileName is required");
         }

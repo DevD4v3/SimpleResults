@@ -18,7 +18,7 @@ public class PagedInfoTests
 
     [TestCase(2)]
     [TestCase(3)]
-    public void HasPrevious_WhenPreviousPageExists_ShouldReturnTrue(int pageNumber) 
+    public void HasPrevious_WhenPreviousPageExists_ShouldReturnTrue(int pageNumber)
     {
         // Arrange
         var pagedInfo = new PagedInfo(pageNumber, pageSize: 1, totalRecords: 10);
@@ -66,7 +66,7 @@ public class PagedInfoTests
         // Act
         Action act = () =>
         {
-            PagedInfo pagedInfo = new (pageNumber: 1, pageSize, totalRecords: 10);
+            PagedInfo pagedInfo = new(pageNumber: 1, pageSize, totalRecords: 10);
         };
 
         // Assert

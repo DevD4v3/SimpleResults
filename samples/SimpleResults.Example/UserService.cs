@@ -12,7 +12,7 @@ public class UserService
 
     public PagedResult<User> GetPagedList(int pageNumber, int pageSize)
     {
-        if(pageNumber <= 0)
+        if (pageNumber <= 0)
         {
             return Result.Invalid("PageNumber must be greater than zero");
         }
@@ -33,7 +33,7 @@ public class UserService
 
     public ListedResult<User> GetAll()
     {
-        if(_users.Count == 0)
+        if (_users.Count == 0)
         {
             return Result.Failure("No user found");
         }
@@ -43,13 +43,13 @@ public class UserService
 
     public Result<User> GetById(string id)
     {
-        if(string.IsNullOrWhiteSpace(id))
+        if (string.IsNullOrWhiteSpace(id))
         {
             return Result.Invalid("ID is required");
         }
 
         var user = _users.Find(u => u.Id == id);
-        if(user is null)
+        if (user is null)
         {
             return Result.NotFound();
         }
@@ -59,7 +59,7 @@ public class UserService
 
     public Result<CreatedGuid> Create(string name)
     {
-        if(string.IsNullOrWhiteSpace(name))
+        if (string.IsNullOrWhiteSpace(name))
         {
             return Result.Invalid("Name is required");
         }
@@ -99,7 +99,7 @@ public class UserService
         }
 
         int index = _users.FindIndex(u => u.Id == id);
-        if(index == -1)
+        if (index == -1)
         {
             return Result.NotFound();
         }
