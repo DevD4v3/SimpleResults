@@ -43,6 +43,7 @@ See the [API documentation](https://DevD4v3.github.io/SimpleResults/api/SimpleRe
 - [Samples](#samples)
 - [Language settings](#language-settings)
 - [Contribution](#contribution)
+- [License](#license)
 
 ## Operation Result Pattern
 
@@ -658,12 +659,16 @@ app.UseRequestLocalization("es");
 
 ## Contribution
 
-Any contribution is welcome! Remember that you can contribute not only in the code, but also in the documentation or even improve the tests.
+Contributions of all kinds are welcome! You can help by improving the code, documentation, or tests.
 
-Follow the steps below:
+To contribute:
 
-- Fork it
-- Create your feature branch (git checkout -b my-new-feature)
-- Commit your changes (git commit -am 'Added some feature')
-- Push to the branch (git push origin my-new-feature)
-- Create new Pull Request
+- Fork the repository.
+- Create a feature branch (`git checkout -b my-new-change`).
+- Commit your changes (`git commit -am "Add some change"`).
+- Push to your branch (`git push origin my-new-change`).
+- Open a Pull Request.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/DevD4v3/SimpleResults/blob/master/LICENSE) file for details.
