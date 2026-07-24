@@ -6,13 +6,13 @@ public class OrderService
 
     public OrderService(List<Order> orders)
     {
-        ArgumentNullException.ThrowIfNull(nameof(orders));
+        ArgumentNullException.ThrowIfNull(orders);
         _orders = orders;
     }
 
     public Result<CreatedGuid> Create(Order order)
     {
-        ArgumentNullException.ThrowIfNull(nameof(order));
+        ArgumentNullException.ThrowIfNull(order);
         _orders.Add(order);
         var guid = Guid.NewGuid();
         order.Id = guid.ToString();

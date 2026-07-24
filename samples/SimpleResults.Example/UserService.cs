@@ -6,7 +6,7 @@ public class UserService
 
     public UserService(List<User> users)
     {
-        ArgumentNullException.ThrowIfNull(nameof(users));
+        ArgumentNullException.ThrowIfNull(users);
         _users = users;
     }
 
