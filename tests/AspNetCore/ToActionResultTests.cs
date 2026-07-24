@@ -3,7 +3,7 @@
 public partial class ToActionResultTests
 {
     [Test]
-    public void ToActionResult_WhenOperationResultIsSuccess_ShouldReturnsOkObjectResult()
+    public void ToActionResult_WhenOperationResultIsSuccess_ShouldReturnOkObjectResult()
     {
         // Arrange
         var expectedData = new Person { Name = "Bob" };
@@ -26,7 +26,7 @@ public partial class ToActionResultTests
     }
 
     [Test]
-    public void ToActionResult_WhenOperationResultIsCreatedWithId_ShouldReturnsCreatedResult()
+    public void ToActionResult_WhenOperationResultIsCreatedWithId_ShouldReturnCreatedResult()
     {
         // Arrange
         var expectedData = new CreatedId { Id = 1 };
@@ -49,7 +49,7 @@ public partial class ToActionResultTests
     }
 
     [Test]
-    public void ToActionResult_WhenOperationResultIsCreatedWithGuid_ShouldReturnsCreatedResult()
+    public void ToActionResult_WhenOperationResultIsCreatedWithGuid_ShouldReturnCreatedResult()
     {
         // Arrange
         var guid = Guid.NewGuid();
@@ -73,7 +73,7 @@ public partial class ToActionResultTests
     }
 
     [Test]
-    public void ToActionResult_WhenOperationResultIsUpdated_ShouldReturnsOkObjectResult()
+    public void ToActionResult_WhenOperationResultIsUpdated_ShouldReturnOkObjectResult()
     {
         // Arrange
         int expectedHttpCode = 200;
@@ -94,7 +94,7 @@ public partial class ToActionResultTests
     }
 
     [Test]
-    public void ToActionResult_WhenOperationResultIsDeleted_ShouldReturnsOkObjectResult()
+    public void ToActionResult_WhenOperationResultIsDeleted_ShouldReturnOkObjectResult()
     {
         // Arrange
         int expectedHttpCode = 200;
@@ -115,7 +115,7 @@ public partial class ToActionResultTests
     }
 
     [Test]
-    public void ToActionResult_WhenOperationResultIsObtained_ShouldReturnsOkObjectResult()
+    public void ToActionResult_WhenOperationResultIsObtained_ShouldReturnOkObjectResult()
     {
         // Arrange
         var expectedData = new Person { Name = "Bob" };
@@ -154,7 +154,7 @@ public partial class ToActionResultTests
     }
 
     [Test]
-    public void ToActionResult_WhenTypeIsListedResultOfT_ShouldReturnsActionResultObject()
+    public void ToActionResult_WhenTypeIsListedResultOfT_ShouldReturnActionResultObject()
     {
         // Arrange
         int expectedHttpCode = 200;
@@ -177,7 +177,7 @@ public partial class ToActionResultTests
     }
 
     [Test]
-    public void ToActionResult_WhenTypeIsPagedResultOfT_ShouldReturnsActionResultObject()
+    public void ToActionResult_WhenTypeIsPagedResultOfT_ShouldReturnActionResultObject()
     {
         // Arrange
         int expectedHttpCode = 200;

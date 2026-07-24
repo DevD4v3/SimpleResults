@@ -4,7 +4,7 @@ public class GetUserByIdTests
 {
     [TestCase(Routes.User.WebApi)]
     [TestCase(Routes.User.MinimalApi)]
-    public async Task Get_WhenUserIsObtained_ShouldReturnsHttpStatusCodeOk(string requestUri)
+    public async Task Get_WhenUserIsObtained_ShouldReturnHttpStatusCodeOk(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();
@@ -29,7 +29,7 @@ public class GetUserByIdTests
 
     [TestCase(Routes.User.WebApi)]
     [TestCase(Routes.User.MinimalApi)]
-    public async Task Get_WhenUserIsNotFound_ShouldReturnsHttpStatusCodeNotFound(string requestUri)
+    public async Task Get_WhenUserIsNotFound_ShouldReturnHttpStatusCodeNotFound(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();

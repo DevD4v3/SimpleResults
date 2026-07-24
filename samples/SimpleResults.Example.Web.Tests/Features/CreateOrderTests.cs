@@ -4,7 +4,7 @@ public class CreateOrderTests
 {
     [TestCase(Routes.Order.ManualValidation)]
     [TestCase(Routes.Order.AutomaticValidation)]
-    public async Task Post_WhenOrderIsCreated_ShouldReturnsHttpStatusCodeCreated(string requestUri)
+    public async Task Post_WhenOrderIsCreated_ShouldReturnHttpStatusCodeCreated(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();
@@ -43,7 +43,7 @@ public class CreateOrderTests
 
     [TestCase(Routes.Order.ManualValidation)]
     [TestCase(Routes.Order.AutomaticValidation)]
-    public async Task Post_WhenModelIsInvalid_ShouldReturnsHttpStatusCodeBadRequest(string requestUri)
+    public async Task Post_WhenModelIsInvalid_ShouldReturnHttpStatusCodeBadRequest(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();

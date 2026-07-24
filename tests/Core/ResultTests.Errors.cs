@@ -3,7 +3,7 @@
 public partial class ResultTests
 {
     [Test]
-    public void Failure_WhenResultIsFailure_ShouldReturnsResultObject()
+    public void Failure_WhenResultIsFailure_ShouldReturnResultObject()
     {
         // Arrange
         var expectedMessage = "Failure";
@@ -21,7 +21,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void Invalid_WhenResultIsInvalid_ShouldReturnsResultObject()
+    public void Invalid_WhenResultIsInvalid_ShouldReturnResultObject()
     {
         // Arrange
         var expectedMessage = "Invalid";
@@ -39,7 +39,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void NotFound_WhenResultIsNotFound_ShouldReturnsResultObject()
+    public void NotFound_WhenResultIsNotFound_ShouldReturnResultObject()
     {
         // Arrange
         var expectedMessage = "NotFound";
@@ -57,7 +57,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void Unauthorized_WhenResultIsUnauthorized_ShouldReturnsResultObject()
+    public void Unauthorized_WhenResultIsUnauthorized_ShouldReturnResultObject()
     {
         // Arrange
         var expectedMessage = "Unauthorized";
@@ -75,7 +75,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void Conflict_WhenResultIsConflict_ShouldReturnsResultObject()
+    public void Conflict_WhenResultIsConflict_ShouldReturnResultObject()
     {
         // Arrange
         var expectedMessage = "Conflict";
@@ -93,7 +93,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void CriticalError_WhenResultIsCriticalError_ShouldReturnsResultObject()
+    public void CriticalError_WhenResultIsCriticalError_ShouldReturnResultObject()
     {
         // Arrange
         var expectedMessage = "CriticalError";
@@ -111,7 +111,7 @@ public partial class ResultTests
      }
 
     [Test]
-    public void Forbidden_WhenResultIsForbidden_ShouldReturnsResultObject()
+    public void Forbidden_WhenResultIsForbidden_ShouldReturnResultObject()
     {
         // Arrange
         var expectedMessage = "Forbidden";

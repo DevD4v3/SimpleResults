@@ -4,7 +4,7 @@ public class CreateUserTests
 {
     [TestCase(Routes.User.WebApi)]
     [TestCase(Routes.User.MinimalApi)]
-    public async Task Post_WhenUserIsCreated_ShouldReturnsHttpStatusCodeCreated(string requestUri)
+    public async Task Post_WhenUserIsCreated_ShouldReturnHttpStatusCodeCreated(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();
@@ -28,7 +28,7 @@ public class CreateUserTests
 
     [TestCase(Routes.User.WebApi)]
     [TestCase(Routes.User.MinimalApi)]
-    public async Task Post_WhenNameIsEmpty_ShouldReturnsHttpStatusCodeBadRequest(string requestUri)
+    public async Task Post_WhenNameIsEmpty_ShouldReturnHttpStatusCodeBadRequest(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();

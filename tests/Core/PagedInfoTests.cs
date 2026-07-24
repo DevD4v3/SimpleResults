@@ -4,7 +4,7 @@ public class PagedInfoTests
 {
     [TestCase(1)]
     [TestCase(0)]
-    public void HasPrevious_WhenThereIsNoPreviousPage_ShouldReturnsFalse(int pageNumber)
+    public void HasPrevious_WhenThereIsNoPreviousPage_ShouldReturnFalse(int pageNumber)
     {
         // Arrange
         var pagedInfo = new PagedInfo(pageNumber, pageSize: 1, totalRecords: 10);
@@ -18,7 +18,7 @@ public class PagedInfoTests
 
     [TestCase(2)]
     [TestCase(3)]
-    public void HasPrevious_WhenPreviousPageExists_ShouldReturnsTrue(int pageNumber) 
+    public void HasPrevious_WhenPreviousPageExists_ShouldReturnTrue(int pageNumber) 
     {
         // Arrange
         var pagedInfo = new PagedInfo(pageNumber, pageSize: 1, totalRecords: 10);
@@ -31,7 +31,7 @@ public class PagedInfoTests
     }
 
     [Test]
-    public void HasNext_WhenThereIsNoNextPage_ShouldReturnsFalse()
+    public void HasNext_WhenThereIsNoNextPage_ShouldReturnFalse()
     {
         // Arrange
         var pagedInfo = new PagedInfo(pageNumber: 2, pageSize: 5, totalRecords: 10);
@@ -44,7 +44,7 @@ public class PagedInfoTests
     }
 
     [Test]
-    public void HasNext_WhenNextPageExists_ShouldReturnsTrue()
+    public void HasNext_WhenNextPageExists_ShouldReturnTrue()
     {
         // Arrange
         var pagedInfo = new PagedInfo(pageNumber: 1, pageSize: 5, totalRecords: 10);

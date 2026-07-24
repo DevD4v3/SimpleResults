@@ -3,7 +3,7 @@
 public partial class ToActionResultTests
 {
     [Test]
-    public void ToActionResult_WhenOperationResultIsInvalid_ShouldReturnsBadRequestObjectResult()
+    public void ToActionResult_WhenOperationResultIsInvalid_ShouldReturnBadRequestObjectResult()
     {
         // Arrange
         int expectedHttpCode = 400;
@@ -25,7 +25,7 @@ public partial class ToActionResultTests
     }
 
     [Test]
-    public void ToActionResult_WhenOperationResultIsNotFound_ShouldReturnsNotFoundObjectResult()
+    public void ToActionResult_WhenOperationResultIsNotFound_ShouldReturnNotFoundObjectResult()
     {
         // Arrange
         int expectedHttpCode = 404;
@@ -47,7 +47,7 @@ public partial class ToActionResultTests
     }
 
     [Test]
-    public void ToActionResult_WhenOperationResultIsUnauthorized_ShouldReturnsUnauthorizedObjectResult()
+    public void ToActionResult_WhenOperationResultIsUnauthorized_ShouldReturnUnauthorizedObjectResult()
     {
         // Arrange
         int expectedHttpCode = 401;
@@ -69,7 +69,7 @@ public partial class ToActionResultTests
     }
 
     [Test]
-    public void ToActionResult_WhenOperationResultIsConflict_ShouldReturnsConflictObjectResult()
+    public void ToActionResult_WhenOperationResultIsConflict_ShouldReturnConflictObjectResult()
     {
         // Arrange
         int expectedHttpCode = 409;
@@ -91,7 +91,7 @@ public partial class ToActionResultTests
     }
 
     [Test]
-    public void ToActionResult_WhenOperationResultIsFailure_ShouldReturnsUnprocessableContentResult()
+    public void ToActionResult_WhenOperationResultIsFailure_ShouldReturnUnprocessableContentResult()
     {
         // Arrange
         int expectedHttpCode = 422;
@@ -113,7 +113,7 @@ public partial class ToActionResultTests
     }
 
     [Test]
-    public void ToActionResult_WhenOperationResultIsCriticalError_ShouldReturnsInternalServerErrorResult()
+    public void ToActionResult_WhenOperationResultIsCriticalError_ShouldReturnInternalServerErrorResult()
     {
         // Arrange
         int expectedHttpCode = 500;
@@ -135,7 +135,7 @@ public partial class ToActionResultTests
     }
 
     [Test]
-    public void ToActionResult_WhenOperationResultIsForbidden_ShouldReturnsForbiddenResult()
+    public void ToActionResult_WhenOperationResultIsForbidden_ShouldReturnForbiddenResult()
     {
         // Arrange
         int expectedHttpCode = 403;

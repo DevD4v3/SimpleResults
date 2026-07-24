@@ -3,7 +3,7 @@
 public class ModelStateDictionaryExtensionsTests
 {
     [Test]
-    public void IsFailed_WhenModelStateIsInvalid_ShouldReturnsTrue()
+    public void IsFailed_WhenModelStateIsInvalid_ShouldReturnTrue()
     {
         // Arrange
         var modelState = new ModelStateDictionary();
@@ -17,7 +17,7 @@ public class ModelStateDictionaryExtensionsTests
     }
 
     [Test]
-    public void IsFailed_WhenModelStateIsValid_ShouldReturnsFalse()
+    public void IsFailed_WhenModelStateIsValid_ShouldReturnFalse()
     {
         // Arrange
         var modelState = new ModelStateDictionary();
@@ -30,7 +30,7 @@ public class ModelStateDictionaryExtensionsTests
     }
 
     [Test]
-    public void Invalid_WhenResultIsInvalidWithoutMessage_ShouldReturnsResultObject()
+    public void Invalid_WhenResultIsInvalidWithoutMessage_ShouldReturnResultObject()
     {
         // Arrange
         var expectedMessage = ResponseMessages.ValidationErrors;
@@ -59,7 +59,7 @@ public class ModelStateDictionaryExtensionsTests
     }
 
     [Test]
-    public void Invalid_WhenResultIsInvalidWithMessage_ShouldReturnsResultObject()
+    public void Invalid_WhenResultIsInvalidWithMessage_ShouldReturnResultObject()
     {
         // Arrange
         var expectedMessage = "Error";
@@ -88,7 +88,7 @@ public class ModelStateDictionaryExtensionsTests
     }
 
     [Test]
-    public void BadRequest_WhenResultIsInvalidWithoutMessage_ShouldReturnsBadRequestObjectResult()
+    public void BadRequest_WhenResultIsInvalidWithoutMessage_ShouldReturnBadRequestObjectResult()
     {
         // Arrange
         int expectedStatus = StatusCodes.Status400BadRequest;
@@ -120,7 +120,7 @@ public class ModelStateDictionaryExtensionsTests
     }
 
     [Test]
-    public void BadRequest_WhenResultIsInvalidWithMessage_ShouldReturnsBadRequestObjectResult()
+    public void BadRequest_WhenResultIsInvalidWithMessage_ShouldReturnBadRequestObjectResult()
     {
         // Arrange
         int expectedStatus = StatusCodes.Status400BadRequest;

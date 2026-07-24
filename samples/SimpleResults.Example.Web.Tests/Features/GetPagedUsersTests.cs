@@ -4,7 +4,7 @@ public class GetPagedUsersTests
 {
     [TestCase(Routes.User.WebApi)]
     [TestCase(Routes.User.MinimalApi)]
-    public async Task Get_WhenPaginatedListIsObtained_ShouldReturnsHttpStatusCodeOk(string requestUri)
+    public async Task Get_WhenPaginatedListIsObtained_ShouldReturnHttpStatusCodeOk(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();
@@ -29,7 +29,7 @@ public class GetPagedUsersTests
 
     [TestCase(Routes.User.WebApi)]
     [TestCase(Routes.User.MinimalApi)]
-    public async Task Get_WhenNoResultsFound_ShouldReturnsHttpStatusCodeUnprocessableEntity(string requestUri)
+    public async Task Get_WhenNoResultsFound_ShouldReturnHttpStatusCodeUnprocessableEntity(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();
@@ -54,7 +54,7 @@ public class GetPagedUsersTests
 
     [TestCase(Routes.User.WebApi)]
     [TestCase(Routes.User.MinimalApi)]
-    public async Task Get_WhenPageNumberIsZero_ShouldReturnsHttpStatusCodeBadRequest(string requestUri)
+    public async Task Get_WhenPageNumberIsZero_ShouldReturnHttpStatusCodeBadRequest(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();

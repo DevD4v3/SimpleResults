@@ -21,7 +21,7 @@ public class ListedResultOfTTests
     }
 
     [Test]
-    public void ImplicitOperator_WhenConvertedFromResultType_ShouldReturnsListedResultOfT()
+    public void ImplicitOperator_WhenConvertedFromResultType_ShouldReturnListedResultOfT()
     {
         // Arrange
         var expectedMessage = ResponseMessages.NotFound;
@@ -39,7 +39,7 @@ public class ListedResultOfTTests
     }
 
     [Test]
-    public void ImplicitOperator_WhenConvertedFromResultOfEnumerableType_ShouldReturnsListedResultOfT()
+    public void ImplicitOperator_WhenConvertedFromResultOfEnumerableType_ShouldReturnListedResultOfT()
     {
         // Arrange
         IEnumerable<Person> expectedData = new List<Person>();
@@ -59,7 +59,7 @@ public class ListedResultOfTTests
     }
 
     [Test]
-    public void ImplicitOperator_WhenConvertedFromResultOfListType_ShouldReturnsListedResultOfT()
+    public void ImplicitOperator_WhenConvertedFromResultOfListType_ShouldReturnListedResultOfT()
     {
         // Arrange
         var expectedData = new List<Person>();
@@ -79,7 +79,7 @@ public class ListedResultOfTTests
     }
 
     [Test]
-    public void ImplicitOperator_WhenConvertedFromResultOfArrayType_ShouldReturnsListedResultOfT()
+    public void ImplicitOperator_WhenConvertedFromResultOfArrayType_ShouldReturnListedResultOfT()
     {
         // Arrange
         var expectedData = new Person[]

@@ -3,7 +3,7 @@
 public partial class ToHttpResultTests
 {
     [Test]
-    public void ToHttpResult_WhenOperationResultIsInvalid_ShouldReturnsHttpResultsBadRequest()
+    public void ToHttpResult_WhenOperationResultIsInvalid_ShouldReturnHttpResultsBadRequest()
     {
         // Arrange
         int expectedHttpCode = 400;
@@ -25,7 +25,7 @@ public partial class ToHttpResultTests
     }
 
     [Test]
-    public void ToHttpResult_WhenOperationResultIsNotFound_ShouldReturnsHttpResultsNotFound()
+    public void ToHttpResult_WhenOperationResultIsNotFound_ShouldReturnHttpResultsNotFound()
     {
         // Arrange
         int expectedHttpCode = 404;
@@ -47,7 +47,7 @@ public partial class ToHttpResultTests
     }
 
     [Test]
-    public void ToHttpResult_WhenOperationResultIsUnauthorized_ShouldReturnsHttpResultsUnauthorized()
+    public void ToHttpResult_WhenOperationResultIsUnauthorized_ShouldReturnHttpResultsUnauthorized()
     {
         // Arrange
         int expectedHttpCode = 401;
@@ -69,7 +69,7 @@ public partial class ToHttpResultTests
     }
 
     [Test]
-    public void ToHttpResult_WhenOperationResultIsConflict_ShouldReturnsHttpResultsConflict()
+    public void ToHttpResult_WhenOperationResultIsConflict_ShouldReturnHttpResultsConflict()
     {
         // Arrange
         int expectedHttpCode = 409;
@@ -91,7 +91,7 @@ public partial class ToHttpResultTests
     }
 
     [Test]
-    public void ToHttpResult_WhenOperationResultIsFailure_ShouldReturnsHttpResultsUnprocessableEntity()
+    public void ToHttpResult_WhenOperationResultIsFailure_ShouldReturnHttpResultsUnprocessableEntity()
     {
         // Arrange
         int expectedHttpCode = 422;
@@ -113,7 +113,7 @@ public partial class ToHttpResultTests
     }
 
     [Test]
-    public void ToHttpResult_WhenOperationResultIsCriticalError_ShouldReturnsHttpResultsInternalServerError()
+    public void ToHttpResult_WhenOperationResultIsCriticalError_ShouldReturnHttpResultsInternalServerError()
     {
         // Arrange
         int expectedHttpCode = 500;
@@ -135,7 +135,7 @@ public partial class ToHttpResultTests
     }
 
     [Test]
-    public void ToHttpResult_WhenOperationResultIsForbidden_ShouldReturnsHttpResultsForbidden()
+    public void ToHttpResult_WhenOperationResultIsForbidden_ShouldReturnHttpResultsForbidden()
     {
         // Arrange
         int expectedHttpCode = 403;

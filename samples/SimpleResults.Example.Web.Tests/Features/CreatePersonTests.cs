@@ -4,7 +4,7 @@ public class CreatePersonTests
 {
     [TestCase(Routes.Person.WebApi)]
     [TestCase(Routes.Person.MinimalApi)]
-    public async Task Post_WhenPersonIsCreated_ShouldReturnsHttpStatusCodeCreated(string requestUri)
+    public async Task Post_WhenPersonIsCreated_ShouldReturnHttpStatusCodeCreated(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();
@@ -31,7 +31,7 @@ public class CreatePersonTests
 
     [TestCase(Routes.Person.WebApi)]
     [TestCase(Routes.Person.MinimalApi)]
-    public async Task Post_WhenPropertiesAreEmpty_ShouldReturnsHttpStatusCodeBadRequest(string requestUri)
+    public async Task Post_WhenPropertiesAreEmpty_ShouldReturnHttpStatusCodeBadRequest(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();

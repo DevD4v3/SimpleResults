@@ -4,7 +4,7 @@ public class DeleteUserTests
 {
     [TestCase(Routes.User.WebApi)]
     [TestCase(Routes.User.MinimalApi)]
-    public async Task Delete_WhenUserIsDeleted_ShouldReturnsHttpStatusCodeOk(string requestUri)
+    public async Task Delete_WhenUserIsDeleted_ShouldReturnHttpStatusCodeOk(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();
@@ -28,7 +28,7 @@ public class DeleteUserTests
 
     [TestCase(Routes.User.WebApi)]
     [TestCase(Routes.User.MinimalApi)]
-    public async Task Delete_WhenUserIsNotFound_ShouldReturnsHttpStatusCodeNotFound(string requestUri)
+    public async Task Delete_WhenUserIsNotFound_ShouldReturnHttpStatusCodeNotFound(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();

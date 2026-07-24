@@ -6,7 +6,7 @@ public class GetFileResultTests
     [TestCase(Routes.File.StreamController)]
     [TestCase(Routes.File.ByteArrayMinimalApi)]
     [TestCase(Routes.File.StreamMinimalApi)]
-    public async Task Get_WhenBytesAreObtained_ShouldReturnsHttpStatusCodeOk(string route)
+    public async Task Get_WhenBytesAreObtained_ShouldReturnHttpStatusCodeOk(string route)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();
@@ -30,7 +30,7 @@ public class GetFileResultTests
     [TestCase(Routes.File.StreamController)]
     [TestCase(Routes.File.ByteArrayMinimalApi)]
     [TestCase(Routes.File.StreamMinimalApi)]
-    public async Task Get_WhenFileNameIsEmpty_ShouldReturnsHttpStatusCodeBadRequest(string requestUri)
+    public async Task Get_WhenFileNameIsEmpty_ShouldReturnHttpStatusCodeBadRequest(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();

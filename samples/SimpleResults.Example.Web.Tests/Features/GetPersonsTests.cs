@@ -4,7 +4,7 @@ public class GetPersonsTests
 {
     [TestCase(Routes.Person.WebApi)]
     [TestCase(Routes.Person.MinimalApi)]
-    public async Task Get_WhenPersonsAreObtained_ShouldReturnsHttpStatusCodeOk(string requestUri)
+    public async Task Get_WhenPersonsAreObtained_ShouldReturnHttpStatusCodeOk(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();
@@ -29,7 +29,7 @@ public class GetPersonsTests
 
     [TestCase(Routes.Person.WebApi)]
     [TestCase(Routes.Person.MinimalApi)]
-    public async Task Get_WhenThereAreNoPersons_ShouldReturnsHttpStatusCodeUnprocessableEntity(string requestUri)
+    public async Task Get_WhenThereAreNoPersons_ShouldReturnHttpStatusCodeUnprocessableEntity(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();

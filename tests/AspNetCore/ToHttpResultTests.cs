@@ -3,7 +3,7 @@
 public partial class ToHttpResultTests
 {
     [Test]
-    public void ToHttpResult_WhenOperationResultIsSuccess_ShouldReturnsHttpResultsOK()
+    public void ToHttpResult_WhenOperationResultIsSuccess_ShouldReturnHttpResultsOK()
     {
         // Arrange
         var expectedData = new Person { Name = "Bob" };
@@ -26,7 +26,7 @@ public partial class ToHttpResultTests
     }
 
     [Test]
-    public void ToHttpResult_WhenOperationResultIsCreatedWithId_ShouldReturnsHttpResultsCreated()
+    public void ToHttpResult_WhenOperationResultIsCreatedWithId_ShouldReturnHttpResultsCreated()
     {
         // Arrange
         var expectedData = new CreatedId { Id = 1 };
@@ -49,7 +49,7 @@ public partial class ToHttpResultTests
     }
 
     [Test]
-    public void ToHttpResult_WhenOperationResultIsCreatedWithGuid_ShouldReturnsHttpResultsCreated()
+    public void ToHttpResult_WhenOperationResultIsCreatedWithGuid_ShouldReturnHttpResultsCreated()
     {
         // Arrange
         var guid = Guid.NewGuid();
@@ -73,7 +73,7 @@ public partial class ToHttpResultTests
     }
 
     [Test]
-    public void ToHttpResult_WhenOperationResultIsUpdated_ShouldReturnsHttpResultsOK()
+    public void ToHttpResult_WhenOperationResultIsUpdated_ShouldReturnHttpResultsOK()
     {
         // Arrange
         int expectedHttpCode = 200;
@@ -94,7 +94,7 @@ public partial class ToHttpResultTests
     }
 
     [Test]
-    public void ToHttpResult_WhenOperationResultIsDeleted_ShouldReturnsHttpResultsOK()
+    public void ToHttpResult_WhenOperationResultIsDeleted_ShouldReturnHttpResultsOK()
     {
         // Arrange
         int expectedHttpCode = 200;
@@ -115,7 +115,7 @@ public partial class ToHttpResultTests
     }
 
     [Test]
-    public void ToHttpResult_WhenOperationResultIsObtained_ShouldReturnsHttpResultsOK()
+    public void ToHttpResult_WhenOperationResultIsObtained_ShouldReturnHttpResultsOK()
     {
         // Arrange
         var expectedData = new Person { Name = "Bob" };
@@ -154,7 +154,7 @@ public partial class ToHttpResultTests
     }
 
     [Test]
-    public void ToHttpResult_WhenTypeIsListedResultOfT_ShouldReturnsHttpResultsOK()
+    public void ToHttpResult_WhenTypeIsListedResultOfT_ShouldReturnHttpResultsOK()
     {
         // Arrange
         int expectedHttpCode = 200;
@@ -177,7 +177,7 @@ public partial class ToHttpResultTests
     }
 
     [Test]
-    public void ToHttpResult_WhenTypeIsPagedResultOfT_ShouldReturnsHttpResultsOK()
+    public void ToHttpResult_WhenTypeIsPagedResultOfT_ShouldReturnHttpResultsOK()
     {
         // Arrange
         int expectedHttpCode = 200;

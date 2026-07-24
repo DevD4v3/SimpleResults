@@ -3,7 +3,7 @@
 public partial class ToHttpResultTests
 {
     [Test]
-    public void ToHttpResult_WhenOperationResultIsByteArrayFileContent_ShouldReturnsFileContentHttpResult()
+    public void ToHttpResult_WhenOperationResultIsByteArrayFileContent_ShouldReturnFileContentHttpResult()
     {
         // Arrange
         byte[] content = [1, 0, 0, 1];
@@ -26,7 +26,7 @@ public partial class ToHttpResultTests
     }
 
     [Test]
-    public void ToHttpResult_WhenOperationResultIsStreamFileContent_ShouldReturnsFileStreamHttpResult()
+    public void ToHttpResult_WhenOperationResultIsStreamFileContent_ShouldReturnFileStreamHttpResult()
     {
         // Arrange
         byte[] expectedBuffer = [1, 1, 0, 1];

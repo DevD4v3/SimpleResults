@@ -3,7 +3,7 @@
 public class ValidationResultExtensionsTests
 {
     [Test]
-    public void IsFailed_WhenValidationResultIsFailed_ShouldReturnsTrue()
+    public void IsFailed_WhenValidationResultIsFailed_ShouldReturnTrue()
     {
         // Arrange
         var person = new Person { Name = string.Empty };
@@ -18,7 +18,7 @@ public class ValidationResultExtensionsTests
     }
 
     [Test]
-    public void IsFailed_WhenValidationResultIsSuccess_ShouldReturnsFalse()
+    public void IsFailed_WhenValidationResultIsSuccess_ShouldReturnFalse()
     {
         // Arrange
         var person = new Person { Name = "Bob" };
@@ -33,7 +33,7 @@ public class ValidationResultExtensionsTests
     }
 
     [TestCaseSource(typeof(FailedValidationTestCases))]
-    public void AsErrors_WhenValidationResultIsReceived_ShouldReturnsCollectionOfErrorMessages(
+    public void AsErrors_WhenValidationResultIsReceived_ShouldReturnCollectionOfErrorMessages(
         Order order,
         string[] expectedErrors)
     {
@@ -49,7 +49,7 @@ public class ValidationResultExtensionsTests
     }
 
     [Test]
-    public void AsErrors_WhenThereAreNoErrors_ShouldReturnsEmptyCollection()
+    public void AsErrors_WhenThereAreNoErrors_ShouldReturnEmptyCollection()
     {
         // Arrange
         var order = new Order
@@ -78,7 +78,7 @@ public class ValidationResultExtensionsTests
     }
 
     [Test]
-    public void Invalid_WhenResultIsInvalidWithoutMessage_ShouldReturnsResultObject()
+    public void Invalid_WhenResultIsInvalidWithoutMessage_ShouldReturnResultObject()
     {
         // Arrange
         var person = new Person { Name = string.Empty };
@@ -102,7 +102,7 @@ public class ValidationResultExtensionsTests
     }
 
     [Test]
-    public void Invalid_WhenResultIsInvalidWithMessage_ShouldReturnsResultObject()
+    public void Invalid_WhenResultIsInvalidWithMessage_ShouldReturnResultObject()
     {
         // Arrange
         var person = new Person { Name = string.Empty };

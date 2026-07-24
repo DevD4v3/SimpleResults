@@ -22,7 +22,7 @@ public class PagedResultOfTTests
     }
 
     [Test]
-    public void ImplicitOperator_WhenConvertedFromResultType_ShouldReturnsPagedResultOfT()
+    public void ImplicitOperator_WhenConvertedFromResultType_ShouldReturnPagedResultOfT()
     {
         // Arrange
         var expectedMessage = ResponseMessages.NotFound;

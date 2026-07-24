@@ -4,7 +4,7 @@ public class GetMessageTests
 {
     [TestCase(Routes.Message.WebApi)]
     [TestCase(Routes.Message.MinimalApi)]
-    public async Task Get_WhenMessageIsBan_ShouldReturnsHttpStatusCodeForbidden(string requestUri)
+    public async Task Get_WhenMessageIsBan_ShouldReturnHttpStatusCodeForbidden(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();
@@ -26,7 +26,7 @@ public class GetMessageTests
 
     [TestCase(Routes.Message.WebApi)]
     [TestCase(Routes.Message.MinimalApi)]
-    public async Task Get_WhenMessageIsError_ShouldReturnsHttpStatusCodeServerError(string requestUri)
+    public async Task Get_WhenMessageIsError_ShouldReturnHttpStatusCodeServerError(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();
@@ -48,7 +48,7 @@ public class GetMessageTests
 
     [TestCase(Routes.Message.WebApi)]
     [TestCase(Routes.Message.MinimalApi)]
-    public async Task Get_WhenMessageIsFalseIdentity_ShouldReturnsHttpStatusCodeUnauthorized(string requestUri)
+    public async Task Get_WhenMessageIsFalseIdentity_ShouldReturnHttpStatusCodeUnauthorized(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();

@@ -3,7 +3,7 @@
 public partial class ToActionResultTests
 {
     [Test]
-    public void ToActionResult_WhenOperationResultIsByteArrayFileContent_ShouldReturnsFileContentResult()
+    public void ToActionResult_WhenOperationResultIsByteArrayFileContent_ShouldReturnFileContentResult()
     {
         // Arrange
         byte[] content = [1, 0, 1, 1];
@@ -25,7 +25,7 @@ public partial class ToActionResultTests
     }
 
     [Test]
-    public void ToActionResult_WhenOperationResultIsStreamFileContent_ShouldReturnsFileStreamResult()
+    public void ToActionResult_WhenOperationResultIsStreamFileContent_ShouldReturnFileStreamResult()
     {
         // Arrange
         byte[] expectedBuffer = [1, 1, 0, 1];

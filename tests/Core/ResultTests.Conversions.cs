@@ -3,7 +3,7 @@
 public partial class ResultTests
 {
     [Test]
-    public void ToResult_WhenTypeIsResult_ShouldReturnsInstanceOfTypeResultOfT()
+    public void ToResult_WhenTypeIsResult_ShouldReturnInstanceOfTypeResultOfT()
     {
         // Arrange
         var expectedMessage = ResponseMessages.Invalid;
@@ -23,7 +23,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void ToListedResult_WhenTypeIsResult_ShouldReturnsInstanceOfTypeListedResultOfT()
+    public void ToListedResult_WhenTypeIsResult_ShouldReturnInstanceOfTypeListedResultOfT()
     {
         // Arrange
         var expectedMessage = ResponseMessages.Invalid;
@@ -46,7 +46,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void ToPagedResult_WhenTypeIsResult_ShouldReturnsInstanceOfTypePagedResultOfT()
+    public void ToPagedResult_WhenTypeIsResult_ShouldReturnInstanceOfTypePagedResultOfT()
     {
         // Arrange
         var expectedMessage = ResponseMessages.Invalid;

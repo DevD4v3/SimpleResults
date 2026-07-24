@@ -21,7 +21,7 @@ public class ResultOfTTests
     }
 
     [Test]
-    public void ImplicitOperator_WhenConvertedFromResultType_ShouldReturnsResultOfT()
+    public void ImplicitOperator_WhenConvertedFromResultType_ShouldReturnResultOfT()
     {
         // Arrange
         var expectedMessage = ResponseMessages.NotFound;
@@ -39,7 +39,7 @@ public class ResultOfTTests
     }
 
     [Test]
-    public void ImplicitOperator_WhenConvertedFromValueOfT_ShouldReturnsResultOfT()
+    public void ImplicitOperator_WhenConvertedFromValueOfT_ShouldReturnResultOfT()
     {
         // Arrange
         var expectedValue = new List<Person>

@@ -20,7 +20,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void Success_WhenResultIsSuccessWithMessage_ShouldReturnsResultOfT()
+    public void Success_WhenResultIsSuccessWithMessage_ShouldReturnResultOfT()
     {
         // Arrange
         var expectedData = new Person { Name = "Test" };
@@ -39,7 +39,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void Success_WhenResultIsSuccessWithoutMessage_ShouldReturnsResultOfT()
+    public void Success_WhenResultIsSuccessWithoutMessage_ShouldReturnResultOfT()
     {
         // Arrange
         var expectedData = new Person { Name = "Test" };
@@ -57,7 +57,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void Success_WhenResultIsSuccessWithMessage_ShouldReturnsPagedResultOfT()
+    public void Success_WhenResultIsSuccessWithMessage_ShouldReturnPagedResultOfT()
     {
         // Arrange
         var expectedData = new List<Person>
@@ -81,7 +81,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void Success_WhenResultIsSuccessWithoutMessage_ShouldReturnsPagedResultOfT()
+    public void Success_WhenResultIsSuccessWithoutMessage_ShouldReturnPagedResultOfT()
     {
         // Arrange
         var expectedData = new List<Person>
@@ -104,7 +104,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void Success_WhenResultIsSuccessWithMessage_ShouldReturnsResultObject()
+    public void Success_WhenResultIsSuccessWithMessage_ShouldReturnResultObject()
     {
         // Arrange
         var expectedMessage = "Success";
@@ -121,7 +121,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void Success_WhenResultIsSuccessWithoutMessage_ShouldReturnsResultObject()
+    public void Success_WhenResultIsSuccessWithoutMessage_ShouldReturnResultObject()
     {
         // Arrange
         var expectedMessage = ResponseMessages.Success;
@@ -138,7 +138,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void CreatedResource_WhenResultIsCreatedResourceWithoutMessage_ShouldReturnsResultObject()
+    public void CreatedResource_WhenResultIsCreatedResourceWithoutMessage_ShouldReturnResultObject()
     {
         // Arrange
         var expectedMessage = ResponseMessages.CreatedResource;
@@ -155,7 +155,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void CreatedResource_WhenResultIsCreatedResourceWithMessage_ShouldReturnsResultObject()
+    public void CreatedResource_WhenResultIsCreatedResourceWithMessage_ShouldReturnResultObject()
     {
         // Arrange
         var expectedMessage = "Created";
@@ -172,7 +172,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void CreatedResource_WhenResultIsCreatedResourceWithId_ShouldReturnsResultObject()
+    public void CreatedResource_WhenResultIsCreatedResourceWithId_ShouldReturnResultObject()
     {
         // Arrange
         var expectedData = new CreatedId { Id = 1 };
@@ -191,7 +191,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void CreatedResource_WhenResultIsCreatedResourceWithGuid_ShouldReturnsResultObject()
+    public void CreatedResource_WhenResultIsCreatedResourceWithGuid_ShouldReturnResultObject()
     {
         // Arrange
         var guid = Guid.NewGuid();
@@ -211,7 +211,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void UpdatedResource_WhenResultIsUpdatedResourceWithSuccess_ShouldReturnsResultObject()
+    public void UpdatedResource_WhenResultIsUpdatedResourceWithSuccess_ShouldReturnResultObject()
     {
         // Arrange
         var expectedMessage = ResponseMessages.UpdatedResource;
@@ -228,7 +228,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void DeletedResource_WhenResultIsDeletedResourceWithSuccess_ShouldReturnsResultObject()
+    public void DeletedResource_WhenResultIsDeletedResourceWithSuccess_ShouldReturnResultObject()
     {
         // Arrange
         var expectedMessage = ResponseMessages.DeletedResource;
@@ -245,7 +245,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void ObtainedResource_WhenResultIsObtainedResourceWithSuccess_ShouldReturnsResultOfT()
+    public void ObtainedResource_WhenResultIsObtainedResourceWithSuccess_ShouldReturnResultOfT()
     {
         // Arrange
         var expectedData = new Person { Name = "Test" };
@@ -264,7 +264,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void ObtainedResources_WhenResultIsObtainedResources_ShouldReturnsListedResultOfT()
+    public void ObtainedResources_WhenResultIsObtainedResources_ShouldReturnListedResultOfT()
     {
         // Arrange
         var expectedData = new List<Person>
@@ -286,7 +286,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void File_WhenResultIsByteArrayFileContent_ShouldReturnsResultOfByteArrayFileContent()
+    public void File_WhenResultIsByteArrayFileContent_ShouldReturnResultOfByteArrayFileContent()
     {
         // Arrange
         byte[] content = [1, 1, 0, 0];
@@ -310,7 +310,7 @@ public partial class ResultTests
     }
 
     [Test]
-    public void File_WhenResultIsStreamFileContent_ShouldReturnsResultOfStreamFileContent()
+    public void File_WhenResultIsStreamFileContent_ShouldReturnResultOfStreamFileContent()
     {
         // Arrange
         byte[] buffer = [1, 0, 1];

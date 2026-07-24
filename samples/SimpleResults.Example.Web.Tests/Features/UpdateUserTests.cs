@@ -4,7 +4,7 @@ public class UpdateUserTests
 {
     [TestCase(Routes.User.WebApi)]
     [TestCase(Routes.User.MinimalApi)]
-    public async Task Put_WhenUserIsUpdated_ShouldReturnsHttpStatusCodeOk(string requestUri)
+    public async Task Put_WhenUserIsUpdated_ShouldReturnHttpStatusCodeOk(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();
@@ -29,7 +29,7 @@ public class UpdateUserTests
 
     [TestCase(Routes.User.WebApi)]
     [TestCase(Routes.User.MinimalApi)]
-    public async Task Put_WhenUserIsNotFound_ShouldReturnsHttpStatusCodeNotFound(string requestUri)
+    public async Task Put_WhenUserIsNotFound_ShouldReturnHttpStatusCodeNotFound(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();
@@ -52,7 +52,7 @@ public class UpdateUserTests
 
     [TestCase(Routes.User.WebApi)]
     [TestCase(Routes.User.MinimalApi)]
-    public async Task Put_WhenNameIsEmpty_ShouldReturnsHttpStatusCodeBadRequest(string requestUri)
+    public async Task Put_WhenNameIsEmpty_ShouldReturnHttpStatusCodeBadRequest(string requestUri)
     {
         // Arrange
         using var factory = new WebApplicationFactory<Program>();
