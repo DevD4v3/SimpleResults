@@ -50,11 +50,8 @@ public class PagedResultOfTTests
             new() { Name = "Alice" }
         ];
 
-        PagedResult<Person> result = new()
-        {
-            IsSuccess = true,
-            Data = expectedData
-        };
+        var pagedInfo = new PagedInfo(pageNumber: 1, pageSize: 10, totalRecords: 2);
+        PagedResult<Person> result = Result.Success(expectedData, pagedInfo);
 
         // Act
         bool actual = result.TryGetValue(out IEnumerable<Person> value);
@@ -69,11 +66,7 @@ public class PagedResultOfTTests
     {
         // Arrange
         var expectedData = Enumerable.Empty<Person>();
-
-        PagedResult<Person> result = new()
-        {
-            Data = expectedData
-        };
+        PagedResult<Person> result = Result.Failure();
 
         // Act
         bool actual = result.TryGetValue(out IEnumerable<Person> value);
