@@ -31,6 +31,7 @@ See the [API documentation](https://DevD4v3.github.io/SimpleResults/api/SimpleRe
   - [Using the Result type](#using-the-result-type)
   - [Using the ListedResult type](#using-the-listedresult-type)
   - [Using the PagedResult type](#using-the-pagedresult-type)
+  - [Using TryGetValue](#using-trygetvalue)
   - [Creating a resource with Result type](#creating-a-resource-with-resultt-type)
   - [Designing errors and success messages](#designing-errors-and-success-messages)
   - [Integration with ASP.NET Core](#integration-with-aspnet-core)
@@ -267,6 +268,56 @@ public class UserService
     }
 }
 ```
+
+### Using `TryGetValue`
+
+The `Result<TValue>`, `ListedResult<TValue>`, and `PagedResult<TValue>` types provide a `TryGetValue` method to retrieve the data associated with the result while checking whether the operation was successful.
+
+The method returns `true` when the operation was successful; otherwise, it returns `false`.
+
+**Example using `Result<TValue>`:**
+
+```cs
+Result<User> result = userService.GetById("123");
+
+if (result.TryGetValue(out var user))
+{
+    Console.WriteLine(user.Name);
+}
+```
+
+**Example using `ListedResult<TValue>`:**
+
+```cs
+ListedResult<User> result = userService.GetAll();
+
+if (result.TryGetValue(out var users))
+{
+    foreach (var user in users)
+    {
+        Console.WriteLine(user.Name);
+    }
+}
+```
+
+**Example using `PagedResult<TValue>`:**
+
+```cs
+PagedResult<User> result = userService.GetPagedList(1, 10);
+
+if (result.TryGetValue(out var users))
+{
+    foreach (var user in users)
+    {
+        Console.WriteLine(user.Name);
+    }
+}
+```
+
+`TryGetValue` provides a convenient alternative to checking the `IsSuccess` property and accessing the `Data` property separately.
+
+The method always assigns the associated `Data` to the output parameter, regardless of whether the operation was successful. The returned boolean indicates the operation's success status.
+
 ### Creating a resource with `Result<T>` type
 
 You can tell the method to return a successfully created resource as a result by using the `Result.CreatedResource` method.
