@@ -1,4 +1,5 @@
 ﻿using SimpleResults.Resources;
+using System.Diagnostics.CodeAnalysis;
 
 namespace SimpleResults;
 
@@ -21,6 +22,20 @@ public sealed class Result<T> : ResultBase
     /// Its default value is <c>null</c>.
     /// </value>
     public T Data { get; init; }
+
+    /// <summary>
+    /// Gets the data associated with the result if the operation was successful.
+    /// </summary>
+    /// <param name="value">The data associated with the result.</param>
+    /// <returns>
+    /// <see langword="true" /> if the operation was successful; otherwise,
+    /// <see langword="false" />.
+    /// </returns>
+    public bool TryGetValue([MaybeNullWhen(false)]out T value)
+    {
+        value = Data;
+        return IsSuccess;
+    }
 
     /// <summary>
     /// Converts an instance of type <see cref="Result"/> to <see cref="Result{T}"/>.

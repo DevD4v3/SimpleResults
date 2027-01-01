@@ -42,7 +42,7 @@ public class ResultOfTTests
     public void ImplicitOperator_WhenConvertedFromValueOfT_ShouldReturnResultOfT()
     {
         // Arrange
-        var expectedValue = new List<Person>
+        var expectedData = new List<Person>
         {
             new() { Name = "Bob" },
             new() { Name = "Alice" }
@@ -50,14 +50,43 @@ public class ResultOfTTests
         var expectedMessage = ResponseMessages.Success;
 
         // Act
-        Result<List<Person>> actual = expectedValue;
+        Result<List<Person>> actual = expectedData;
 
         // Asserts
-        actual.Data.Should().BeEquivalentTo(expectedValue);
+        actual.Data.Should().BeEquivalentTo(expectedData);
         actual.IsSuccess.Should().BeTrue();
         actual.IsFailed.Should().BeFalse();
         actual.Message.Should().Be(expectedMessage);
         actual.Errors.Should().BeEmpty();
         actual.Status.Should().Be(ResultStatus.Ok);
+    }
+
+    [Test]
+    public void TryGetValue_WhenResultIsSuccessful_ShouldReturnTrueAndData()
+    {
+        // Arrange
+        var expectedData = new Person { Name = "Bob" };
+        Result<Person> result = Result.Success(expectedData);
+
+        // Act
+        bool actual = result.TryGetValue(out Person value);
+
+        // Assert
+        actual.Should().BeTrue();
+        value.Should().BeSameAs(expectedData);
+    }
+
+    [Test]
+    public void TryGetValue_WhenResultIsFailed_ShouldReturnFalseAndDefaultData()
+    {
+        // Arrange
+        Result<Person> result = Result.NotFound();
+
+        // Act
+        bool actual = result.TryGetValue(out Person value);
+
+        // Assert
+        actual.Should().BeFalse();
+        value.Should().BeNull();
     }
 }
