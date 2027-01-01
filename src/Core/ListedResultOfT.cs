@@ -24,6 +24,20 @@ public sealed class ListedResult<T> : ResultBase
     /// </value>
     public IEnumerable<T> Data { get; init; } = Enumerable.Empty<T>();
 
+    /// <summary>
+    /// Gets the list of data associated with the result if the operation was successful.
+    /// </summary>
+    /// <param name="value">The list of data associated with the result.</param>
+    /// <returns>
+    /// <see langword="true" /> if the operation was successful; otherwise,
+    /// <see langword="false" />.
+    /// </returns>
+    public bool TryGetValue(out IEnumerable<T> value)
+    {
+        value = Data;
+        return IsSuccess;
+    }
+
     private static ListedResult<T> CreateInstance(ResultBase result, IEnumerable<T> data) => new()
     {
         Data = data,

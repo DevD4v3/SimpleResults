@@ -100,4 +100,39 @@ public class ListedResultOfTTests
         actual.Errors.Should().BeEmpty();
         actual.Status.Should().Be(ResultStatus.Ok);
     }
+
+    [Test]
+    public void TryGetValue_WhenResultIsSuccessful_ShouldReturnTrueAndData()
+    {
+        // Arrange
+        IEnumerable<Person> expectedData =
+        [
+            new() { Name = "Bob" },
+            new() { Name = "Alice" }
+        ];
+
+        ListedResult<Person> result = Result.Success(expectedData);
+
+        // Act
+        bool actual = result.TryGetValue(out IEnumerable<Person> value);
+
+        // Assert
+        actual.Should().BeTrue();
+        value.Should().BeEquivalentTo(expectedData);
+    }
+
+    [Test]
+    public void TryGetValue_WhenResultIsFailed_ShouldReturnFalseAndData()
+    {
+        // Arrange
+        var expectedData = Enumerable.Empty<Person>();
+        ListedResult<Person> result = Result.Failure();
+
+        // Act
+        bool actual = result.TryGetValue(out IEnumerable<Person> value);
+
+        // Assert
+        actual.Should().BeFalse();
+        value.Should().BeEquivalentTo(expectedData);
+    }
 }

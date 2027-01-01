@@ -33,6 +33,20 @@ public sealed class PagedResult<T> : ResultBase
     public PagedInfo PagedInfo { get; init; }
 
     /// <summary>
+    /// Gets the data of a page if the operation was successful.
+    /// </summary>
+    /// <param name="value">The data of the page.</param>
+    /// <returns>
+    /// <see langword="true" /> if the operation was successful; otherwise,
+    /// <see langword="false" />.
+    /// </returns>
+    public bool TryGetValue(out IEnumerable<T> value)
+    {
+        value = Data;
+        return IsSuccess;
+    }
+
+    /// <summary>
     /// Converts an instance of type <see cref="Result"/> to <see cref="PagedResult{T}"/>.
     /// </summary>
     /// <param name="result">An instance of type <see cref="Result"/>.</param>
